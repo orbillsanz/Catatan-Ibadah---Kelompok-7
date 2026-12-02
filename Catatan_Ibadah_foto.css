@@ -1,0 +1,5 @@
+/* Foto situs. Path relatif terhadap file CSS ini, jadi folder "foto" harus sejajar dengan index.html */
+:root {
+  --foto-masjid: url("foto/masjid.jpg");
+  --foto-quran: url("foto/quran.jpg");
+}
